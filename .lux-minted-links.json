@@ -1,0 +1,26 @@
+[
+  {
+    "routePrefix": "/docs",
+    "slug": "drive-shared-b089717c",
+    "targetMode": "portal",
+    "targetUrl": "",
+    "cloakPreset": "drive",
+    "cloakTitle": "My Drive - Google Drive",
+    "faviconUrl": "https://ssl.gstatic.com/docs/doclist/images/drive_2022q3_32dp.png",
+    "hostOrigin": "https://cdn.statically.io/gh/Lunorrr/giggidys/main/public/luxv2.svg",
+    "nonce": "b089717c2961",
+    "createdAt": "2026-12-13T04:37:51.242Z"
+  },
+  {
+    "routePrefix": "/canvas",
+    "slug": "drive-workspace-470f7b34",
+    "targetMode": "portal",
+    "targetUrl": "",
+    "cloakPreset": "drive",
+    "cloakTitle": "My Drive - Google Drive",
+    "faviconUrl": "https://ssl.gstatic.com/docs/doclist/images/drive_2022q3_32dp.png",
+    "hostOrigin": "https://testingcf.jsdelivr.net/gh/Lunorrr/giggidys@main/public/luxv2.svg",
+    "nonce": "470f7b34f3ef",
+    "createdAt": "2026-12-13T04:37:55.438Z"
+  }
+]
